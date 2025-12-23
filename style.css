@@ -1,0 +1,60 @@
+*{
+    font-family: 'Poppins';
+}
+.Left{
+    flex-shrink: 1;
+    flex-grow: 1;
+    flex-basis: 29.5em;
+}
+.Right{
+    flex-shrink: 1;
+    flex-grow: 1;
+    flex-basis: 29.5rem;
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+}
+.Right h1{
+    color: #1e293b;
+    font-size: 2rem;
+}
+.Right p{
+    color: #64748b;
+    font-size: 1rem;
+    margin-top: -1rem;
+}
+.Right button{
+    color: white;
+    background-color: #1e3a8a;
+    font-size: 1rem;
+    padding-inline: 0.2rem;
+    padding-block: 0.5rem;
+    border-radius: 15px;
+    border:none;
+    width: 8rem;
+    transition: 0.8s ease, 0.8s ease;
+}
+.Right button:hover{
+        transform: translatex(0.3rem);
+}
+.Content{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: 80rem;
+    margin-inline: auto;
+    gap: 1rem;
+}
+.Left img{
+    height: auto;
+    width: 100%;
+}
+.Container{
+    padding: 2rem;
+}
+.Credit{
+    text-align: center;
+    color: #64748b;
+    text-decoration: underline;
+    text-decoration-thickness: 0.005rem;
+}
